@@ -6,10 +6,19 @@ Using pyang tool to list the containers in the ietf-routing module:
 
 \cisco-xe-1693> pyang -f tree .\ietf-routing.yang
 
-Containers are :
+The Containers are :
 routing-state 
 routing
 
+Configure the router you automating with some example static routes
 
+Run the python script :
+RESTCONF GET ietf-routing-routing.py 
+to print the JSON data from the restconf GET to the routing instance
+
+The resulting json data is in the yang model format for ietf-routing model and containing the static routing list here we can configure the static routes 
+For each static route we can configure the destination-prefix, next-hop and the outgoing-interface.
+
+       
 
 
