@@ -20,7 +20,7 @@ to print the JSON data from the RESTCONF GET to the routing instance
 
 The resulting json data is in the yang model format for ietf-routing model and containing the static routing list here we can use this data model to configure the static routes using RESTCONF API calls in a Python script.
 
-For each static route in the json we can configure the destination-prefix, next-hop and the outgoing-interface.
+For each static route configured in the json data we can configure the destination-prefix, next-hop and the outgoing-interface.
 
        
 
