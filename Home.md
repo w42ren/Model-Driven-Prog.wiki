@@ -16,7 +16,7 @@ Configure the router you are automating with some example static routes so the Y
 
 Run the python script :
 RESTCONF GET ietf-routing-routing.py 
-to print the JSON data from the restconf GET to the routing instance
+to print the JSON data from the RESTCONF GET to the routing instance
 
 The resulting json data is in the yang model format for ietf-routing model and containing the static routing list here we can use this data model to configure the static routes using RESTCONF API calls in a Python script.
 
