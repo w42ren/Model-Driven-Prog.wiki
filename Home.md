@@ -12,7 +12,7 @@ routing-state
 
 routing
 
-Configure the router you automating with some example static routes
+Configure the router you are automating with some example static routes so the Yang data + json data for this config can be viewed using the folowing script :
 
 Run the python script :
 RESTCONF GET ietf-routing-routing.py 
